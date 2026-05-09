@@ -2,6 +2,11 @@
 
 > A small desktop utility for Windows, Linux, and macOS that lets you reuse a single VirtualBox image archive to spin up as many independent VMs as you want — without re-downloading the archive, manually editing `.vbox` XML, or wrestling with VirtualBox's UUID collision errors.
 
+<p align="center">
+  <img src="docs/screenshots/tool-gui.png" alt="VirtualBox UUID Tool main window with confirmation summary" width="900">
+</p>
+<p align="center"><sub><em>The main window after a successful run, with the confirmation summary.</em></sub></p>
+
 ---
 
 ## Table of contents
@@ -146,6 +151,11 @@ The GUI's modern theme uses [`sv-ttk`](https://pypi.org/project/sv-ttk/), instal
 6. Open VirtualBox — the new VM is in the list, in the standard VMs folder, ready to run.
 
 To create another clone later, re-extract the same archive into a fresh staging folder and repeat with a different name. Each run produces an independent VM in its own folder under your VirtualBox VMs directory.
+
+<p align="center">
+  <img src="docs/screenshots/vm-running.png" alt="The cloned VM registered and running in VirtualBox Manager" width="900">
+</p>
+<p align="center"><sub><em>The cloned "Kali Krunk" VM registered in VirtualBox Manager and running.</em></sub></p>
 
 ---
 
